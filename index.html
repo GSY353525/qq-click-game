@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点击方块游戏</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Firebase配置 -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>点击方块游戏</h1>
+        <div class="score-container">
+            <p>当前分数: <span id="score">0</span></p>
+            <p>最佳分数: <span id="best-score">0</span></p>
+        </div>
+        <div id="game-area">
+            <div id="clickable-square"></div>
+        </div>
+        <div class="controls">
+            <button id="reset-btn">重置分数</button>
+            <button id="save-btn">保存分数</button>
+        </div>
+        <div class="leaderboard">
+            <h2>排行榜</h2>
+            <div id="leaderboard-list"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
